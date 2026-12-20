@@ -1,0 +1,22 @@
+{
+  "name": "soda-rush",
+  "version": "1.0.0",
+  "private": true,
+  "description": "汽水飞车 · 单指海岸竞速",
+  "homepage": "https://hust-changge.github.io/soda-rush/",
+  "scripts": {
+    "build": "node build.cjs --pages",
+    "build:offline": "node build.cjs",
+    "share": "node tools/share.cjs",
+    "test": "node tests/rules.cjs && node tests/wx-adapter.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "test:pages": "node tests/pages.cjs",
+    "test:online": "node tests/realplay.cjs --pages"
+  },
+  "devDependencies": {
+    "jsqr": "1.4.0",
+    "playwright": "1.62.1",
+    "pngjs": "7.0.0",
+    "qrcode": "1.5.4"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "汽水飞车 · 海岸喷射竞速",
+  "compileType": "game",
+  "projectname": "soda-rush",
+  "appid": "touristappid",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true
+  },
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": ".git" },
+      { "type": "folder", "value": "play" },
+      { "type": "folder", "value": "docs" },
+      { "type": "folder", "value": "web" },
+      { "type": "folder", "value": "tools" },
+      { "type": "folder", "value": "tests" },
+      { "type": "folder", "value": "node_modules" },
+      { "type": "file", "value": "package.json" },
+      { "type": "file", "value": "package-lock.json" },
+      { "type": "file", "value": ".gitignore" },
+      { "type": "file", "value": ".gitattributes" },
+      { "type": "file", "value": "build.cjs" },
+      { "type": "file", "value": "README.md" }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+node_modules/
+.cache/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+project.private.config.json
+miniprogram_npm/
+.vscode/
+.idea/
+test-results/
+playwright-report/
